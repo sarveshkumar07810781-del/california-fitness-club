@@ -1,0 +1,6 @@
+{
+  "name": "California Fitness Club Dubai",
+  "description": "Premier gym, indoor swimming pool, group fitness, and personal training club in Al Nahda 2, Dubai. Book your 1-day free trial pass on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
